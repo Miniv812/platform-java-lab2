@@ -78,7 +78,10 @@ cd platform-java-lab2
 ## Результати роботи
 
 ### Запуск юніт-тестів у IntelliJ IDEA
+<img width="974" height="259" alt="изображение" src="https://github.com/user-attachments/assets/0fef7643-9ca0-4359-bf0c-93b4ee95d5ad" />
 
 ### Збірка та виконання тестів у консолі через Gradle
+<img width="974" height="130" alt="изображение" src="https://github.com/user-attachments/assets/8565c479-91b9-4d19-877d-96bee2fbbd68" />
 
 ### Згенерований звіт JUnit 5 в `build/reports/tests/test/index.html`
+<img width="974" height="366" alt="изображение" src="https://github.com/user-attachments/assets/535eed85-4015-47ac-8f79-1fe13293cc76" />
